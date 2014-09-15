@@ -432,7 +432,7 @@ cp AUTHORS COPYING NEWS README $PWD/tmp/usr/share/doc/libcdata
 
 To create the package (directory):
 ```
-pkgbuild --root $PWD/tmp --identifier com.google.code.p.libcdata --version <version> --ownership recommended ../libcdata-<version>.pkg
+pkgbuild --root $PWD/tmp --identifier com.github.libyal.libcdata --version <version> --ownership recommended ../libcdata-<version>.pkg
 ```
 
 To create a distributable disk image:
