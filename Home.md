@@ -6,5 +6,5 @@ Project information:
 
 For more information see:
 * [How to build from source](https://github.com/libyal/libcdata/wiki/Building)
-* [Downloads](https://googledrive.com/host/0B3fBvzttpiiSRzFtamhtVUlwYm8/)
+* [Downloads](https://github.com/libyal/libcdata/releases)
 
