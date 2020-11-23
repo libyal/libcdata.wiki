@@ -2,7 +2,6 @@ libcdata is a for cross-platform C generic data functions.
 
 Project information:
 
-
 * Status: alpha
 * Licence: LGPLv3+
 
